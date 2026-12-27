@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Укажите параметры груза и дату готовности для индивидуального расчёта ставки.">
+  <meta name="theme-color" content="#F1F5F9">
+  <title>Груз из Алматы в Ташкент — YakubByte</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/demo.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+  <header class="topbar"><nav class="shell" aria-label="Навигация">
+    <span class="wordmark">Контур Маршрут · автоперевозки</span><a href="../">Все примеры</a>
+  </nav></header>
+      <main class="shell" id="main">
+        <div class="hero">
+          <div class="hero-copy">
+            <p class="overline">Перевозка с запросом ставки</p>
+            <h1>Груз из Алматы в Ташкент</h1>
+            <p>Укажите параметры груза и дату готовности для индивидуального расчёта ставки.</p>
+            <a class="button main-cta" href="#request">Запросить ставку</a>
+          </div><section class="offer-board" aria-labelledby="formats">
+    <h2 id="formats">Варианты перевозки</h2>
+    
+    <div class="options">
+      <article class="option" data-category="">
+        <div><h3>Сборный груз</h3><p>Место в машине на регулярном маршруте</p><small>Для небольших партий</small></div>
+        <button class="button" type="button" data-pick="Сборный груз" aria-label="Выбрать: Сборный груз">Выбрать</button>
+      </article><article class="option" data-category="">
+        <div><h3>Отдельная машина</h3><p>Машина под одного отправителя</p><small>Для полной загрузки</small></div>
+        <button class="button" type="button" data-pick="Отдельная машина" aria-label="Выбрать: Отдельная машина">Выбрать</button>
+      </article><article class="option" data-category="">
+        <div><h3>Перевозка с температурным режимом</h3><p>Подбор машины под условия хранения</p><small>По параметрам груза</small></div>
+        <button class="button" type="button" data-pick="Перевозка с температурным режимом" aria-label="Выбрать: Перевозка с температурным режимом">Выбрать</button>
+      </article>
+    </div>
+  </section>
+        </div>
+        <section class="section" id="request" aria-labelledby="request-title">
+          <h2 id="request-title">Параметры груза</h2>
+          <div class="request-grid">
+            <form id="demo-form">
+              <div class="form-grid"><label class="field">Тип перевозки<select name="category" data-label="Тип перевозки" required><option value="">Выберите вариант</option><option>Сборный груз</option><option>Отдельная машина</option><option>Перевозка с температурным режимом</option></select></label><label class="field">Вес, кг<input name="weight" data-label="Вес, кг" type="number" min="0.01" step="0.01" required></label><label class="field">Объём, м³<input name="volume" data-label="Объём, м³" type="number" min="0.01" step="0.01" required></label><label class="field">Дата готовности<input name="date" data-label="Дата готовности" type="date" required></label><label class="field">Особенности и температурный режим<input name="details" data-label="Особенности и температурный режим" type="text" maxlength="160" placeholder="По желанию"></label></div>
+              <button class="button" type="submit" disabled>Сформировать заявку</button>
+              <p class="note">Заявка демонстрационная. Данные не отправляются.</p>
+            </form>
+            <section id="receipt" class="receipt" tabindex="-1" aria-labelledby="receipt-title" hidden>
+              <span class="status" id="status" role="status"></span>
+              <h3 id="receipt-title">Запрос ставки Алматы — Ташкент</h3>
+              <dl id="receipt-rows"></dl>
+              <p>Логист подберёт машину и проверит ограничения по грузу перед расчётом.</p>
+            </section>
+          </div>
+        </section>
+      </main><footer class="shell"><a href="../">Другие лендинги YakubByte</a></footer>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Выберите программу и способ получения сертификата.">
+  <meta name="theme-color" content="#F1F5F9">
+  <title>Подарочный сертификат в спа — YakubByte</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/demo.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+  <header class="topbar"><nav class="shell" aria-label="Навигация">
+    <span class="wordmark">Тихий час · спа-студия</span><a href="../">Все примеры</a>
+  </nav></header>
+      <main class="shell" id="main">
+        <div class="hero">
+          <div class="hero-copy">
+            <p class="overline">Подарочные сертификаты</p>
+            <h1>Подарочный сертификат в спа</h1>
+            <p>Выберите программу и способ получения сертификата.</p>
+            <a class="button main-cta" href="#request">Выбрать сертификат</a>
+          </div><section class="offer-board" aria-labelledby="formats">
+    <h2 id="formats">Подарочные программы</h2>
+    
+    <div class="options">
+      <article class="option" data-category="">
+        <div><h3>Час отдыха</h3><p>Индивидуальная программа</p><small>60 минут</small></div>
+        <button class="button" type="button" data-pick="Час отдыха" aria-label="Выбрать: Час отдыха">Выбрать</button>
+      </article><article class="option" data-category="">
+        <div><h3>Долгая пауза</h3><p>Расширенная программа с зоной отдыха</p><small>90 минут</small></div>
+        <button class="button" type="button" data-pick="Долгая пауза" aria-label="Выбрать: Долгая пауза">Выбрать</button>
+      </article><article class="option" data-category="">
+        <div><h3>Время вдвоём</h3><p>Программа для двух гостей</p><small>60 минут на двоих</small></div>
+        <button class="button" type="button" data-pick="Время вдвоём" aria-label="Выбрать: Время вдвоём">Выбрать</button>
+      </article>
+    </div>
+  </section>
+        </div>
+        <section class="section" id="request" aria-labelledby="request-title">
+          <h2 id="request-title">Оформление сертификата</h2>
+          <div class="request-grid">
+            <form id="demo-form">
+              <div class="form-grid"><label class="field">Программа<select name="category" data-label="Программа" required><option value="">Выберите вариант</option><option>Час отдыха</option><option>Долгая пауза</option><option>Время вдвоём</option></select></label><label class="field">Получение<select name="delivery" data-label="Получение" required><option value="">Выберите вариант</option><option>Электронный сертификат</option><option>Печатный конверт</option></select></label><label class="field">Желаемая дата получения<input name="date" data-label="Желаемая дата получения" type="date" required></label><label class="field">Текст пожелания<input name="details" data-label="Текст пожелания" type="text" maxlength="160" placeholder="По желанию"></label></div>
+              <button class="button" type="submit" disabled>Сформировать заявку</button>
+              <p class="note">Заявка демонстрационная. Данные не отправляются.</p>
+            </form>
+            <section id="receipt" class="receipt" tabindex="-1" aria-labelledby="receipt-title" hidden>
+              <span class="status" id="status" role="status"></span>
+              <h3 id="receipt-title">Запрос на сертификат</h3>
+              <dl id="receipt-rows"></dl>
+              <p>Студия согласует оформление и способ получения.</p>
+            </section>
+          </div>
+        </section>
+      </main><footer class="shell"><a href="../">Другие лендинги YakubByte</a></footer>
+</body>
+</html>

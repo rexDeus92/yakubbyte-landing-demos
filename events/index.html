@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Расскажите о дате, числе гостей и формате вечера, чтобы получить смету.">
+  <meta name="theme-color" content="#F1F5F9">
+  <title>Зал для вашего события — YakubByte</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/demo.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+  <header class="topbar"><nav class="shell" aria-label="Навигация">
+    <span class="wordmark">Тёплый зал · камерные события</span><a href="../">Все примеры</a>
+  </nav></header>
+      <main class="shell" id="main">
+        <div class="hero">
+          <div class="hero-copy">
+            <p class="overline">Банкеты и мероприятия</p>
+            <h1>Зал для вашего события</h1>
+            <p>Расскажите о дате, числе гостей и формате вечера, чтобы получить смету.</p>
+            <a class="button main-cta" href="#request">Запросить смету</a>
+          </div><section class="offer-board" aria-labelledby="formats">
+    <h2 id="formats">Варианты рассадки</h2>
+    
+    <div class="options">
+      <article class="option" data-category="">
+        <div><h3>Ужин за общим столом</h3><p>Один длинный стол для камерной встречи</p><small>До 24 гостей</small></div>
+        <button class="button" type="button" data-pick="Ужин за общим столом" aria-label="Выбрать: Ужин за общим столом">Выбрать</button>
+      </article><article class="option" data-category="">
+        <div><h3>Банкет</h3><p>Отдельные столы и место для танцев</p><small>До 60 гостей</small></div>
+        <button class="button" type="button" data-pick="Банкет" aria-label="Выбрать: Банкет">Выбрать</button>
+      </article><article class="option" data-category="">
+        <div><h3>Фуршет</h3><p>Свободная рассадка и пространство для общения</p><small>До 80 гостей</small></div>
+        <button class="button" type="button" data-pick="Фуршет" aria-label="Выбрать: Фуршет">Выбрать</button>
+      </article>
+    </div>
+  </section>
+        </div>
+        <section class="section" id="request" aria-labelledby="request-title">
+          <h2 id="request-title">Расскажите о событии</h2>
+          <div class="request-grid">
+            <form id="demo-form">
+              <div class="form-grid"><label class="field">Формат<select name="category" data-label="Формат" required><option value="">Выберите вариант</option><option>Ужин за общим столом</option><option>Банкет</option><option>Фуршет</option></select></label><label class="field">Дата события<input name="date" data-label="Дата события" type="date" required></label><label class="field">Число гостей<input name="guests" data-label="Число гостей" type="number" min="1" step="1" required></label><label class="field">Ориентир бюджета<input name="budget" data-label="Ориентир бюджета" type="text" maxlength="160" placeholder="По желанию"></label></div>
+              <button class="button" type="submit" disabled>Сформировать заявку</button>
+              <p class="note">Заявка демонстрационная. Данные не отправляются.</p>
+            </form>
+            <section id="receipt" class="receipt" tabindex="-1" aria-labelledby="receipt-title" hidden>
+              <span class="status" id="status" role="status"></span>
+              <h3 id="receipt-title">Бриф для менеджера зала</h3>
+              <dl id="receipt-rows"></dl>
+              <p>Менеджер проверит дату и подберёт варианты меню.</p>
+            </section>
+          </div>
+        </section>
+      </main><footer class="shell"><a href="../">Другие лендинги YakubByte</a></footer>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Выберите напиток или выпечку и укажите время самовывоза.">
+  <meta name="theme-color" content="#F1F5F9">
+  <title>Кофе к вашему приходу — YakubByte</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/demo.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+  <header class="topbar"><nav class="shell" aria-label="Навигация">
+    <span class="wordmark">Утро у окна · кофейня</span><a href="../">Все примеры</a>
+  </nav></header>
+      <main class="shell" id="main">
+        <div class="hero">
+          <div class="hero-copy">
+            <p class="overline">Меню и предзаказ</p>
+            <h1>Кофе к вашему приходу</h1>
+            <p>Выберите напиток или выпечку и укажите время самовывоза.</p>
+            <a class="button main-cta" href="#request">Собрать предзаказ</a>
+          </div><section class="offer-board" aria-labelledby="formats">
+    <h2 id="formats">Меню на вынос</h2>
+    <div class="filters" role="group" aria-label="Фильтр вариантов">
+      <button class="filter" type="button" data-filter="" aria-pressed="true">Все</button>
+      <button class="filter" type="button" data-filter="Напитки" aria-pressed="false">Напитки</button><button class="filter" type="button" data-filter="Выпечка" aria-pressed="false">Выпечка</button><button class="filter" type="button" data-filter="Наборы" aria-pressed="false">Наборы</button>
+    </div>
+    <div class="options">
+      <article class="option" data-category="Напитки">
+        <div><h3>Капучино</h3><p>Эспрессо и молоко</p><small>300 мл</small></div>
+        <button class="button" type="button" data-pick="Капучино" aria-label="Выбрать: Капучино">Выбрать</button>
+      </article><article class="option" data-category="Напитки">
+        <div><h3>Флэт уайт</h3><p>Двойной эспрессо и молоко</p><small>200 мл</small></div>
+        <button class="button" type="button" data-pick="Флэт уайт" aria-label="Выбрать: Флэт уайт">Выбрать</button>
+      </article><article class="option" data-category="Выпечка">
+        <div><h3>Круассан</h3><p>Сливочная выпечка</p><small>1 штука</small></div>
+        <button class="button" type="button" data-pick="Круассан" aria-label="Выбрать: Круассан">Выбрать</button>
+      </article><article class="option" data-category="Наборы">
+        <div><h3>Кофе и круассан</h3><p>Капучино и сливочный круассан</p><small>Набор</small></div>
+        <button class="button" type="button" data-pick="Кофе и круассан" aria-label="Выбрать: Кофе и круассан">Выбрать</button>
+      </article>
+    </div>
+  </section>
+        </div>
+        <section class="section" id="request" aria-labelledby="request-title">
+          <h2 id="request-title">Самовывоз</h2>
+          <div class="request-grid">
+            <form id="demo-form">
+              <div class="form-grid"><label class="field">Позиция<select name="category" data-label="Позиция" required><option value="">Выберите вариант</option><option>Капучино</option><option>Флэт уайт</option><option>Круассан</option><option>Кофе и круассан</option></select></label><label class="field">Количество<input name="quantity" data-label="Количество" type="number" min="1" step="1" required></label><label class="field">Время самовывоза<select name="time" data-label="Время самовывоза" required><option value="">Выберите вариант</option><option>09:30</option><option>10:00</option><option>12:00</option><option>14:30</option></select></label></div>
+              <button class="button" type="submit" disabled>Сформировать заявку</button>
+              <p class="note">Заявка демонстрационная. Данные не отправляются.</p>
+            </form>
+            <section id="receipt" class="receipt" tabindex="-1" aria-labelledby="receipt-title" hidden>
+              <span class="status" id="status" role="status"></span>
+              <h3 id="receipt-title">Предзаказ к выбранному времени</h3>
+              <dl id="receipt-rows"></dl>
+              <p>Кофейня подтверждает наличие и время выдачи.</p>
+            </section>
+          </div>
+        </section>
+      </main><footer class="shell"><a href="../">Другие лендинги YakubByte</a></footer>
+</body>
+</html>

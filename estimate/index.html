@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Выберите изделие, укажите габариты и добавьте фото помещения для предварительной оценки.">
+  <meta name="theme-color" content="#F1F5F9">
+  <title>Мебель по вашим размерам — YakubByte</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/demo.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+  <header class="topbar"><nav class="shell" aria-label="Навигация">
+    <span class="wordmark">Линия дуба · мебельная мастерская</span><a href="../">Все примеры</a>
+  </nav></header>
+      <main class="shell" id="main">
+        <div class="hero">
+          <div class="hero-copy">
+            <p class="overline">Услуга с расчётом</p>
+            <h1>Мебель по вашим размерам</h1>
+            <p>Выберите изделие, укажите габариты и добавьте фото помещения для предварительной оценки.</p>
+            <a class="button main-cta" href="#request">Запросить оценку</a>
+          </div><section class="offer-board" aria-labelledby="formats">
+    <h2 id="formats">Что можно заказать</h2>
+    
+    <div class="options">
+      <article class="option" data-category="">
+        <div><h3>Встроенный шкаф</h3><p>Используем нишу по всей ширине и высоте</p><small>Для спальни</small></div>
+        <button class="button" type="button" data-pick="Встроенный шкаф" aria-label="Выбрать: Встроенный шкаф">Выбрать</button>
+      </article><article class="option" data-category="">
+        <div><h3>Прихожая</h3><p>Место для одежды, обуви и мелочей</p><small>Для входной зоны</small></div>
+        <button class="button" type="button" data-pick="Прихожая" aria-label="Выбрать: Прихожая">Выбрать</button>
+      </article><article class="option" data-category="">
+        <div><h3>Тумба в гостиную</h3><p>Хранение с закрытыми секциями и открытыми полками</p><small>Для гостиной</small></div>
+        <button class="button" type="button" data-pick="Тумба в гостиную" aria-label="Выбрать: Тумба в гостиную">Выбрать</button>
+      </article>
+    </div>
+  </section>
+        </div>
+        <section class="section" id="request" aria-labelledby="request-title">
+          <h2 id="request-title">Параметры заказа</h2>
+          <div class="request-grid">
+            <form id="demo-form">
+              <div class="form-grid"><label class="field">Изделие<select name="category" data-label="Изделие" required><option value="">Выберите вариант</option><option>Встроенный шкаф</option><option>Прихожая</option><option>Тумба в гостиную</option></select></label><label class="field">Ширина, см<input name="width" data-label="Ширина, см" type="number" min="1" step="1" required></label><label class="field">Высота, см<input name="height" data-label="Высота, см" type="number" min="1" step="1" required></label><label class="field">Фото помещения<input name="photo" data-label="Фото помещения" type="file" accept="image/*"></label><label class="field">Пожелания к материалу<input name="details" data-label="Пожелания к материалу" type="text" maxlength="160" placeholder="По желанию"></label></div>
+              <button class="button" type="submit" disabled>Сформировать заявку</button>
+              <p class="note">Заявка демонстрационная. Данные не отправляются.</p>
+            </form>
+            <section id="receipt" class="receipt" tabindex="-1" aria-labelledby="receipt-title" hidden>
+              <span class="status" id="status" role="status"></span>
+              <h3 id="receipt-title">Бриф на оценку мебели</h3>
+              <dl id="receipt-rows"></dl>
+              <p>Мастер уточнит материалы и комплектацию перед расчётом.</p>
+            </section>
+          </div>
+        </section>
+      </main><footer class="shell"><a href="../">Другие лендинги YakubByte</a></footer>
+</body>
+</html>

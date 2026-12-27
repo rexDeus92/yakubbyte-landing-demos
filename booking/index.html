@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Выберите формат занятия и удобное время для первого визита.">
+  <meta name="theme-color" content="#F1F5F9">
+  <title>Пилатес в своём темпе — YakubByte</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/demo.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+  <header class="topbar"><nav class="shell" aria-label="Навигация">
+    <span class="wordmark">Ритм · студия движения</span><a href="../">Все примеры</a>
+  </nav></header>
+      <main class="shell" id="main">
+        <div class="hero">
+          <div class="hero-copy">
+            <p class="overline">Запись на услугу</p>
+            <h1>Пилатес в своём темпе</h1>
+            <p>Выберите формат занятия и удобное время для первого визита.</p>
+            <a class="button main-cta" href="#request">Записаться на пробное</a>
+          </div><section class="offer-board" aria-labelledby="formats">
+    <h2 id="formats">Форматы занятий</h2>
+    
+    <div class="options">
+      <article class="option" data-category="">
+        <div><h3>Пилатес с нуля</h3><p>Спокойный старт с базовыми движениями</p><small>45 минут</small></div>
+        <button class="button" type="button" data-pick="Пилатес с нуля" aria-label="Выбрать: Пилатес с нуля">Выбрать</button>
+      </article><article class="option" data-category="">
+        <div><h3>Реформер</h3><p>Работа на тренажёре в мини-группе</p><small>50 минут</small></div>
+        <button class="button" type="button" data-pick="Реформер" aria-label="Выбрать: Реформер">Выбрать</button>
+      </article><article class="option" data-category="">
+        <div><h3>Индивидуально</h3><p>Занятие один на один с инструктором</p><small>55 минут</small></div>
+        <button class="button" type="button" data-pick="Индивидуально" aria-label="Выбрать: Индивидуально">Выбрать</button>
+      </article>
+    </div>
+  </section>
+        </div>
+        <section class="section" id="request" aria-labelledby="request-title">
+          <h2 id="request-title">Пробное занятие</h2>
+          <div class="request-grid">
+            <form id="demo-form">
+              <div class="form-grid"><label class="field">Занятие<select name="category" data-label="Занятие" required><option value="">Выберите вариант</option><option>Пилатес с нуля</option><option>Реформер</option><option>Индивидуально</option></select></label><label class="field">Удобная дата<input name="date" data-label="Удобная дата" type="date" required></label><label class="field">Удобное время<select name="time" data-label="Удобное время" required><option value="">Выберите вариант</option><option>10:00</option><option>13:30</option><option>18:00</option></select></label><label class="field">Опыт<select name="experience" data-label="Опыт" required><option value="">Выберите вариант</option><option>Начинаю с нуля</option><option>Уже занимался</option></select></label></div>
+              <button class="button" type="submit" disabled>Сформировать заявку</button>
+              <p class="note">Заявка демонстрационная. Данные не отправляются.</p>
+            </form>
+            <section id="receipt" class="receipt" tabindex="-1" aria-labelledby="receipt-title" hidden>
+              <span class="status" id="status" role="status"></span>
+              <h3 id="receipt-title">Запрос на занятие</h3>
+              <dl id="receipt-rows"></dl>
+              <p>Студия подтверждает время и присылает информацию о первом занятии.</p>
+            </section>
+          </div>
+        </section>
+      </main><footer class="shell"><a href="../">Другие лендинги YakubByte</a></footer>
+</body>
+</html>

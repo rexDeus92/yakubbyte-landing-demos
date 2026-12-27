@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Сравните программы и выберите день выезда из Ташкента.">
+  <meta name="theme-color" content="#F1F5F9">
+  <title>Поездка в Чимган — YakubByte</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/demo.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+  <header class="topbar"><nav class="shell" aria-label="Навигация">
+    <span class="wordmark">За перевалом · поездки в горы</span><a href="../">Все примеры</a>
+  </nav></header>
+      <main class="shell" id="main">
+        <div class="hero">
+          <div class="hero-copy">
+            <p class="overline">Тур по одному направлению</p>
+            <h1>Поездка в Чимган</h1>
+            <p>Сравните программы и выберите день выезда из Ташкента.</p>
+            <a class="button main-cta" href="#request">Запросить даты</a>
+          </div><section class="offer-board" aria-labelledby="formats">
+    <h2 id="formats">Программы</h2>
+    
+    <div class="options">
+      <article class="option" data-category="">
+        <div><h3>Панорамный день</h3><p>Остановки у горных видов и прогулка</p><small>1 день</small></div>
+        <button class="button" type="button" data-pick="Панорамный день" aria-label="Выбрать: Панорамный день">Выбрать</button>
+      </article><article class="option" data-category="">
+        <div><h3>Чимган и Чарвак</h3><p>Горная прогулка и обзорная остановка у воды</p><small>1 день</small></div>
+        <button class="button" type="button" data-pick="Чимган и Чарвак" aria-label="Выбрать: Чимган и Чарвак">Выбрать</button>
+      </article><article class="option" data-category="">
+        <div><h3>Выходные в горах</h3><p>Маршрут с ночёвкой для небольшой группы</p><small>2 дня</small></div>
+        <button class="button" type="button" data-pick="Выходные в горах" aria-label="Выбрать: Выходные в горах">Выбрать</button>
+      </article>
+    </div>
+  </section>
+        </div>
+        <section class="section" id="request" aria-labelledby="request-title">
+          <h2 id="request-title">Параметры поездки</h2>
+          <div class="request-grid">
+            <form id="demo-form">
+              <div class="form-grid"><label class="field">Программа<select name="category" data-label="Программа" required><option value="">Выберите вариант</option><option>Панорамный день</option><option>Чимган и Чарвак</option><option>Выходные в горах</option></select></label><label class="field">Желаемая дата<input name="date" data-label="Желаемая дата" type="date" required></label><label class="field">Количество человек<input name="people" data-label="Количество человек" type="number" min="1" step="1" required></label><label class="field">Начало маршрута<select name="pickup" data-label="Начало маршрута" required><option value="">Выберите вариант</option><option>Выезд из Ташкента</option><option>Встреча на месте</option></select></label></div>
+              <button class="button" type="submit" disabled>Сформировать заявку</button>
+              <p class="note">Заявка демонстрационная. Данные не отправляются.</p>
+            </form>
+            <section id="receipt" class="receipt" tabindex="-1" aria-labelledby="receipt-title" hidden>
+              <span class="status" id="status" role="status"></span>
+              <h3 id="receipt-title">Запрос на тур в Чимган</h3>
+              <dl id="receipt-rows"></dl>
+              <p>Организатор уточнит наличие мест и итоговую стоимость.</p>
+            </section>
+          </div>
+        </section>
+      </main><footer class="shell"><a href="../">Другие лендинги YakubByte</a></footer>
+</body>
+</html>

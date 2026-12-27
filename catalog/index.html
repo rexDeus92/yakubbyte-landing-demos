@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Выберите число комнат, сравните планировки и запросите просмотр объекта.">
+  <meta name="theme-color" content="#F1F5F9">
+  <title>Квартиры для просмотра — YakubByte</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/demo.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+  <header class="topbar"><nav class="shell" aria-label="Навигация">
+    <span class="wordmark">Окна города · подбор квартир</span><a href="../">Все примеры</a>
+  </nav></header>
+      <main class="shell" id="main">
+        <div class="hero">
+          <div class="hero-copy">
+            <p class="overline">Каталог с выбором</p>
+            <h1>Квартиры для просмотра</h1>
+            <p>Выберите число комнат, сравните планировки и запросите просмотр объекта.</p>
+            <a class="button main-cta" href="#request">Запросить просмотр</a>
+          </div><section class="offer-board" aria-labelledby="formats">
+    <h2 id="formats">Объекты</h2>
+    <div class="filters" role="group" aria-label="Фильтр вариантов">
+      <button class="filter" type="button" data-filter="" aria-pressed="true">Все</button>
+      <button class="filter" type="button" data-filter="Студии" aria-pressed="false">Студии</button><button class="filter" type="button" data-filter="1 комната" aria-pressed="false">1 комната</button><button class="filter" type="button" data-filter="2 комнаты" aria-pressed="false">2 комнаты</button>
+    </div>
+    <div class="options">
+      <article class="option" data-category="Студии">
+        <div><h3>Студия у парка</h3><p>Открытая планировка и окна во двор</p><small>36 м²</small></div>
+        <button class="button" type="button" data-pick="Студия у парка" aria-label="Выбрать: Студия у парка">Выбрать</button>
+      </article><article class="option" data-category="1 комната">
+        <div><h3>Квартира с лоджией</h3><p>Спальня и отдельная кухня</p><small>54 м²</small></div>
+        <button class="button" type="button" data-pick="Квартира с лоджией" aria-label="Выбрать: Квартира с лоджией">Выбрать</button>
+      </article><article class="option" data-category="2 комнаты">
+        <div><h3>Квартира на углу</h3><p>Две комнаты с окнами на разные стороны</p><small>71 м²</small></div>
+        <button class="button" type="button" data-pick="Квартира на углу" aria-label="Выбрать: Квартира на углу">Выбрать</button>
+      </article><article class="option" data-category="2 комнаты">
+        <div><h3>Квартира с кабинетом</h3><p>Дополнительная комната для работы</p><small>78 м²</small></div>
+        <button class="button" type="button" data-pick="Квартира с кабинетом" aria-label="Выбрать: Квартира с кабинетом">Выбрать</button>
+      </article>
+    </div>
+  </section>
+        </div>
+        <section class="section" id="request" aria-labelledby="request-title">
+          <h2 id="request-title">Просмотр квартиры</h2>
+          <div class="request-grid">
+            <form id="demo-form">
+              <div class="form-grid"><label class="field">Объект<select name="category" data-label="Объект" required><option value="">Выберите вариант</option><option>Студия у парка</option><option>Квартира с лоджией</option><option>Квартира на углу</option><option>Квартира с кабинетом</option></select></label><label class="field">Дата просмотра<input name="date" data-label="Дата просмотра" type="date" required></label><label class="field">Время<select name="time" data-label="Время" required><option value="">Выберите вариант</option><option>11:00</option><option>14:00</option><option>18:30</option></select></label></div>
+              <button class="button" type="submit" disabled>Сформировать заявку</button>
+              <p class="note">Заявка демонстрационная. Данные не отправляются.</p>
+            </form>
+            <section id="receipt" class="receipt" tabindex="-1" aria-labelledby="receipt-title" hidden>
+              <span class="status" id="status" role="status"></span>
+              <h3 id="receipt-title">Запрос на просмотр</h3>
+              <dl id="receipt-rows"></dl>
+              <p>Агент проверит доступность объекта и подтвердит встречу.</p>
+            </section>
+          </div>
+        </section>
+      </main><footer class="shell"><a href="../">Другие лендинги YakubByte</a></footer>
+</body>
+</html>
